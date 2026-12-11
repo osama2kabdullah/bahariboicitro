@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Hind_Siliguri } from "next/font/google";
+import { Tiro_Bangla } from "next/font/google";
 import "./globals.css";
 
-const hindSiliguri = Hind_Siliguri({
+const hindSiliguri = Tiro_Bangla ({
+  weight: "400",
   subsets: ["bengali", "latin"],
-  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
   variable: "--font-bangla",
 });
 
