@@ -739,7 +739,7 @@ export default function LandingPage() {
       <div className="sticky-bar">
         <div className="sticky-inner">
           <div className="sticky-price">
-            ৫০০ গ্রাম: ৮৫০ টাকা
+            ৫০০ গ্রাম: ৭৫০ টাকা
           </div>
           <a href="#order-section" className="cta-btn sticky-btn">
             অর্ডার করুন
